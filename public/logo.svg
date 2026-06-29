@@ -1,0 +1,14 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tyre ring mark -->
+  <circle cx="24" cy="24" r="18" stroke="white" stroke-width="2.5" fill="none"/>
+  <circle cx="24" cy="24" r="11" stroke="#39B54A" stroke-width="2" fill="none"/>
+  <circle cx="24" cy="24" r="4" fill="#39B54A"/>
+  <!-- Spokes -->
+  <line x1="24" y1="6" x2="24" y2="13" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="35" x2="24" y2="42" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="6" y1="24" x2="13" y2="24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="35" y1="24" x2="42" y2="24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wordmark -->
+  <text x="54" y="21" font-family="'Space Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="white" letter-spacing="-0.5">HURIA</text>
+  <text x="54" y="36" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="500" fill="#39B54A" letter-spacing="3.5">TYRES</text>
+</svg>

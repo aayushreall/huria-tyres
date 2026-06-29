@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "brands": "Brands",
+    "services": "Services",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "enquire": "Enquire Now"
+  },
+  "hero": {
+    "tagline": "Trusted for Every Road.",
+    "tagline2": "Built for Every Field.",
+    "sub": "Authorised dealer of BKT & Yokohama. Serving Haryana for over 20 years.",
+    "cta_whatsapp": "WhatsApp Us",
+    "cta_call": "Call Now",
+    "cta_visit": "Visit Store",
+    "since": "20+ Years",
+    "location": "VPO Nigdhu, Karnal"
+  },
+  "about": {
+    "label": "Our Story",
+    "heading": "Two Decades of Trust on Every Terrain",
+    "body": "From a single shop opposite the Gurudwara in VPO Nigdhu, Huria Tyres has grown into one of Haryana's most trusted tyre dealers — authorised by BKT and Yokohama, and stocking every major brand for bikes, cars, tractors, and commercial vehicles.",
+    "stat1_num": "20+",
+    "stat1_label": "Years in Business",
+    "stat2_num": "2",
+    "stat2_label": "Authorised Brands",
+    "stat3_num": "7",
+    "stat3_label": "Days a Week"
+  },
+  "brands": {
+    "label": "Brand Partners",
+    "heading": "World-Class Brands, Local Expertise",
+    "authorized": "Authorised Dealer",
+    "also": "Also Available"
+  },
+  "services": {
+    "label": "What We Do",
+    "heading": "Complete Tyre Solutions",
+    "s1_title": "Agricultural Tyres",
+    "s1_desc": "From tractor to harvester. BKT and Yokohama agri tyres for every field condition in Haryana.",
+    "s2_title": "Commercial Vehicles",
+    "s2_desc": "Truck, bus and heavy vehicle tyres. Durability rated for Indian highways and rough terrain.",
+    "s3_title": "Passenger Cars",
+    "s3_desc": "Premium tyres for cars and SUVs. MRF, Michelin, Bridgestone and more — all under one roof.",
+    "s4_title": "Two Wheelers",
+    "s4_desc": "Bike and scooter tyres across all brands. Quick fitment, expert advice.",
+    "s5_title": "Expert Consultation",
+    "s5_desc": "Not sure which tyre? Our team has 20+ years of local knowledge to guide you right.",
+    "s6_title": "Tyre Fitment",
+    "s6_desc": "Professional on-site fitment. No rush, done right."
+  },
+  "gallery": {
+    "label": "Inside Huria Tyres",
+    "heading": "The Inventory Speaks for Itself",
+    "cap1": "Warehouse inventory — extensive tyre stock",
+    "cap2": "Shop front — BKT Authorised Dealer, VPO Nigdhu",
+    "cap3": "Recent installation — New Holland tractor",
+    "cap4": "Field-ready — Sonalika DI-750 with BKT tyres"
+  },
+  "contact": {
+    "label": "Get in Touch",
+    "heading": "We're Always Open for Business",
+    "sub": "Walk in, call us, or send a WhatsApp. No appointments needed.",
+    "phone_label": "Phone",
+    "whatsapp_label": "WhatsApp",
+    "address_label": "Address",
+    "address": "Opposite Gurudwara, VPO Nigdhu\nDistrict Karnal, Haryana, India",
+    "hours_label": "Business Hours",
+    "hours": "Open All 7 Days",
+    "cta_whatsapp": "Send WhatsApp Message",
+    "cta_call": "Call Us Now",
+    "cta_maps": "Open in Maps"
+  },
+  "footer": {
+    "tagline": "Trusted for Every Road. Built for Every Field.",
+    "rights": "© 2025 Huria Tyres. All rights reserved.",
+    "location": "Opposite Gurudwara, VPO Nigdhu, Karnal"
+  }
+}
